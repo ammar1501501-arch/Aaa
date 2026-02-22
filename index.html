@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Flame | بيتزا وبرجر وشاورما</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
+
+body{
+background:#111;
+color:#fff;
+overflow-x:hidden;
+}
+
+header{
+background:#000;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:2px solid #b8860b;
+}
+
+header h1{
+color:#b8860b;
+font-weight:900;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin:0 15px;
+transition:.3s;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#b8860b;
+}
+
+.hero{
+height:85vh;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.8)),
+url('https://images.unsplash.com/photo-1555992336-03a23c6e4f69') center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero h2{
+font-size:55px;
+color:#b8860b;
+}
+
+.hero p{
+margin-top:15px;
+font-size:20px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 30px;
+background:#b8860b;
+color:#000;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:#ffcc00;
+}
+
+.section{
+padding:70px 40px;
+text-align:center;
+}
+
+.section h2{
+color:#b8860b;
+margin-bottom:40px;
+font-size:35px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1c1c1c;
+border-radius:15px;
+overflow:hidden;
+transition:.4s;
+box-shadow:0 0 15px rgba(0,0,0,.6);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #b8860b;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.price{
+color:#b8860b;
+font-weight:bold;
+margin-top:10px;
+}
+
+.spicy{
+color:red;
+font-weight:bold;
+}
+
+.cold{
+color:#00ccff;
+font-weight:bold;
+}
+
+footer{
+background:#000;
+padding:20px;
+text-align:center;
+border-top:2px solid #b8860b;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Royal Flame</h1>
+<nav>
+<a href="#">الرئيسية</a>
+<a href="#hot">🔥 الحار</a>
+<a href="#cold">❄️ البارد</a>
+<a href="#contact">تواصل</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h2>نكهة الملوك 👑</h2>
+<p>بيتزا - برجر - شاورما - عصائر طازجة</p>
+<a href="#hot" class="btn">اطلب الآن</a>
+</div>
+</section>
+
+<section class="section" id="hot">
+<h2>🔥 قسم الحار</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65">
+<div class="card-content">
+<h3>بيتزا سبايسي</h3>
+<p class="spicy">حار 🔥</p>
+<p class="price">32 ريال</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<div class="card-content">
+<h3>برجر حار</h3>
+<p class="spicy">حار جداً 🌶</p>
+<p class="price">27 ريال</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604908554007-1d65c3b3ed6b">
+<div class="card-content">
+<h3>شاورما نار</h3>
+<p class="spicy">حار 🔥</p>
+<p class="price">20 ريال</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="cold">
+<h2>❄️ قسم البارد</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1553531889-56cc480ac5cb">
+<div class="card-content">
+<h3>عصير برتقال</h3>
+<p class="cold">بارد ❄️</p>
+<p class="price">12 ريال</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505253213348-cd54c94b5b54">
+<div class="card-content">
+<h3>موهيتو</h3>
+<p class="cold">بارد ومنعش</p>
+<p class="price">15 ريال</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1497534446932-c925b458314e">
+<div class="card-content">
+<h3>ميلك شيك شوكولاتة</h3>
+<p class="cold">بارد</p>
+<p class="price">18 ريال</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="contact">
+<h2>📍 تواصل معنا</h2>
+<p>المدينة المنورة</p>
+<p>📞 05xxxxxxxx</p>
+</section>
+
+<footer>
+© 2026 Royal Flame - جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
